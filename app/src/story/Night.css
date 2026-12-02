@@ -1,0 +1,92 @@
+.nt {
+  --row: 40px;
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  border-radius: 12px;
+  background: #08090b;
+  display: grid;
+  place-items: center;
+}
+/* The reading room behind the clock: a PACS screen, soft and dim, working through the list. */
+.nt-pacs {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  grid-template-rows: auto 2fr 1fr;
+  filter: blur(5px) brightness(0.5);
+  transform: scale(1.03);
+  pointer-events: none;
+}
+.nt-bar {
+  display: flex;
+  gap: 18px;
+  padding: 10px 18px;
+  border-bottom: 1px solid #22262d;
+  background: #16181c;
+  font-size: 13px;
+  color: #a7aeb8;
+}
+.nt-bar b { color: #e8eaee; }
+.nt-view { position: relative; min-height: 0; background: #000; }
+.nt-view img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  opacity: 0;
+  transition: opacity 200ms var(--demo-out);
+}
+.nt-view img.nt-on { opacity: 1; }
+.nt-wl {
+  position: relative;
+  min-height: 0;
+  overflow: hidden;
+  container-type: size;
+  border-top: 1px solid #22262d;
+  background: #1b1e23;
+  -webkit-mask-image: linear-gradient(transparent, #000 45%);
+  mask-image: linear-gradient(transparent, #000 45%);
+}
+/* Newest row at the bottom; the list rises one row per prelim. */
+.nt-list { position: absolute; left: 0; right: 0; top: 0; transform: translateY(calc(100cqh - (var(--at) + 1) * var(--row))); will-change: transform; }
+.nt-row {
+  height: var(--row);
+  display: grid;
+  grid-template-columns: 96px 150px 1fr 120px;
+  align-items: center;
+  gap: 16px;
+  padding: 0 24px;
+  border-bottom: 1px solid #22262d;
+  font-size: 14px;
+  color: #8b939e;
+  white-space: nowrap;
+}
+.nt-row b { font-weight: 600; color: #e8eaee; }
+.nt-row i { font-style: normal; text-align: right; font-size: 12.5px; color: var(--agree); }
+.nt-row-open { background: rgba(138, 180, 255, 0.12); }
+.nt-row-open i { color: #8ab4ff; }
+
+.nt-clock {
+  z-index: 1;
+  display: grid;
+  justify-items: center;
+  gap: 6px;
+  margin-bottom: 8vh;
+  text-align: center;
+  text-shadow: 0 2px 30px rgba(0, 0, 0, 0.9);
+}
+.nt-clock span { font-size: 15px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--dim); }
+.nt-clock b { font-size: 120px; font-weight: 650; line-height: 1; letter-spacing: -0.04em; }
+.nt-clock small { font-size: 16px; color: var(--dim); }
+
+@media (max-width: 760px) {
+  .nt { --row: 36px; border-radius: 0; }
+  .nt-row { grid-template-columns: 70px 1fr 90px; font-size: 12.5px; padding: 0 14px; }
+  .nt-row > span:nth-child(3) { display: none; }
+  .nt-clock b { font-size: 68px; }
+  .nt-clock span, .nt-clock small { font-size: 13px; }
+}
+
+.nt-noimg { position: absolute; inset: 0; display: grid; place-items: center; color: var(--dim); }

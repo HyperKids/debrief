@@ -1,0 +1,11 @@
+{
+  "name": "debrief",
+  "compatibility_date": "2026-11-29",
+  "main": "worker/index.ts",
+  "assets": { "directory": "./dist", "not_found_handling": "single-page-application", "run_worker_first": ["/api/*"] },
+  "ratelimits": [{ "name": "DRAFT_RATE_LIMIT", "namespace_id": "20261202", "simple": { "limit": 20, "period": 60 } },
+    { "name": "PUSH_RATE_LIMIT", "namespace_id": "20261203", "simple": { "limit": 5, "period": 60 } }],
+  "durable_objects": { "bindings": [{ "name": "DRAFT_COUNTER", "class_name": "DraftCounter" }] },
+  "migrations": [{ "tag": "draft-counter-v1", "new_sqlite_classes": ["DraftCounter"] }],
+  "routes": [{ "pattern": "debrief.iyk.gg", "custom_domain": true }]
+}

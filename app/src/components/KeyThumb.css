@@ -1,0 +1,3 @@
+.keythumb { position: relative; overflow: hidden; border-radius: 8px; background: #000; flex: none; }
+.keythumb img, .keythumb-ov { position: absolute; display: block; }
+.keythumb-ov .overlay { width: 100%; height: 100%; }

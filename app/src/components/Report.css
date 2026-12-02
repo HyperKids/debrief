@@ -1,0 +1,53 @@
+.report {
+  font-size: 14.5px;
+  line-height: 1.55;
+  color: rgba(255, 255, 255, 0.84);
+}
+.report section + section { margin-top: 14px; }
+.report h4 {
+  margin: 0 0 3px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--faint);
+}
+.report p { margin: 0; padding: 2px 0; }
+.report p > span + span::before { content: ' '; }
+.report b { font-weight: 600; color: var(--ink); }
+.report del {
+  color: #ff8a7d;
+  background: rgba(255, 107, 92, 0.1);
+  text-decoration-color: rgba(255, 138, 125, 0.75);
+  border-radius: 3px;
+  padding: 0 2px;
+}
+.report ins {
+  color: #7fe0b4;
+  background: rgba(95, 208, 160, 0.12);
+  text-decoration: none;
+  border-radius: 3px;
+  padding: 0 2px;
+}
+.chg-style del,
+.chg-style ins {
+  color: var(--faint);
+  background: rgba(255, 255, 255, 0.05);
+  text-decoration-color: rgba(255, 255, 255, 0.3);
+}
+.chg-style small {
+  font-size: 10px;
+  margin-left: 5px;
+  padding: 1px 6px;
+  border-radius: 8px;
+  border: 1px solid var(--line);
+  color: var(--faint);
+  vertical-align: 1px;
+  white-space: nowrap;
+}
+
+.report-compact { padding: 10px 0; }
+.report-compact h4 { margin-top: 8px; }
+.report-compact h4:first-child { margin-top: 0; }
+.report-ctx { opacity: 0.5; }
+.report-gap { color: var(--faint); opacity: 0.6; line-height: 1; padding: 4px 0; letter-spacing: 0.1em; }

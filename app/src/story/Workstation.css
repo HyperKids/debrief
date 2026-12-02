@@ -1,0 +1,48 @@
+/* A PACS workstation card. 1120 x 620 on desktop, scaled to fit; full stage on phones. */
+.ws {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 1120px;
+  height: 620px;
+  border-radius: 10px;
+  overflow: hidden;
+  background: #16181c;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.1), 0 30px 80px rgba(0, 0, 0, 0.5);
+}
+.ws-bar {
+  flex: none;
+  height: 34px;
+  background: #262a31;
+  color: #d9dde3;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 0 14px;
+  font-size: 12px;
+}
+.ws-bar b { font-weight: 600; }
+.ws-bar span { color: #a7aeb8; }
+.ws-bar .ws-clock { margin-left: auto; color: #d9dde3; }
+.ws-body { flex: 1; min-height: 0; display: grid; }
+.ws-view { position: relative; display: flex; flex-direction: column; min-height: 0; min-width: 0; background: #000; }
+.ws-stack { flex: 1; min-height: 0; }
+
+@media (max-width: 760px) {
+  .ws {
+    inset: 0;
+    left: 0;
+    top: 0;
+    width: auto;
+    height: auto;
+    transform: none !important;
+    border-radius: 0;
+    box-shadow: none;
+    border-top: 1px solid var(--line);
+  }
+  .ws-bar { height: 28px; gap: 10px; font-size: 11px; }
+  .ws-bar-list { display: none; }
+  .ws-body { display: flex; flex-direction: column; }
+}

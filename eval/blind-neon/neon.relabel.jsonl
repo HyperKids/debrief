@@ -1,0 +1,70 @@
+{"id": "neon-001", "label": "major", "why": "Adds an acute right lower lobe segmental pulmonary embolism."}
+{"id": "neon-002", "label": "minor", "why": "Adds an incidental benign simple left renal cyst."}
+{"id": "neon-003", "label": "wording", "why": "Adds attending attestation without changing the interpretation."}
+{"id": "neon-004", "label": "none", "why": "Reports are identical."}
+{"id": "neon-005", "label": "major", "why": "Adds a new acute left frontoparietal subdural hematoma."}
+{"id": "neon-006", "label": "major", "why": "Diagnoses acute retrocecal appendicitis with an appendicolith."}
+{"id": "neon-007", "label": "minor", "why": "Adds an incidental benign hepatic hemangioma."}
+{"id": "neon-008", "label": "wording", "why": "Adds praise and attending agreement."}
+{"id": "neon-009", "label": "major", "why": "Adds a new right apical pneumothorax after central line placement."}
+{"id": "neon-010", "label": "wording", "why": "Expands abbreviations while preserving the findings."}
+{"id": "neon-011", "label": "major", "why": "Adds an acute minimally displaced type II odontoid fracture."}
+{"id": "neon-012", "label": "minor", "why": "Adds mild hepatic steatosis."}
+{"id": "neon-013", "label": "major", "why": "Upgrades cholelithiasis to acute calculous cholecystitis with an impacted neck stone."}
+{"id": "neon-014", "label": "wording", "why": "Rephrases the negative assessment of acute osseous injury."}
+{"id": "neon-015", "label": "major", "why": "Adds an acute left precentral gyrus infarct."}
+{"id": "neon-016", "label": "minor", "why": "Adds a small sliding hiatal hernia."}
+{"id": "neon-017", "label": "major", "why": "Retracts segmental pulmonary embolism after identifying motion and contrast mixing artifact."}
+{"id": "neon-018", "label": "none", "why": "Reports are identical."}
+{"id": "neon-019", "label": "minor", "why": "Adds incidental moderate coronary artery calcification."}
+{"id": "neon-020", "label": "wording", "why": "Rephrases the clear lungs and negative acute findings."}
+{"id": "neon-021", "label": "major", "why": "Adds a suspicious spiculated lung mass requiring malignancy workup."}
+{"id": "neon-022", "label": "minor", "why": "Adds a chronic right basal ganglia lacunar infarct."}
+{"id": "neon-023", "label": "wording", "why": "Rephrases the negative appendix and bowel findings."}
+{"id": "neon-024", "label": "major", "why": "Retracts moderate pneumothorax after identifying a skin fold artifact."}
+{"id": "neon-025", "label": "minor", "why": "Adds mild chronic maxillary sinus mucosal thickening."}
+{"id": "neon-026", "label": "major", "why": "Reclassifies suspected acute C5 fracture as a benign chronic limbus vertebra."}
+{"id": "neon-027", "label": "wording", "why": "Rephrases the negative gallbladder assessment."}
+{"id": "neon-028", "label": "minor", "why": "Adds an incidental subcentimeter thyroid nodule below the stated workup threshold."}
+{"id": "neon-029", "label": "major", "why": "Corrects subdural hematoma laterality and direction of midline shift."}
+{"id": "neon-030", "label": "none", "why": "Reports are identical."}
+{"id": "neon-031", "label": "minor", "why": "Adds a chronic healed left sixth rib fracture."}
+{"id": "neon-032", "label": "major", "why": "Revised aneurysm diameter crosses the stated repair threshold."}
+{"id": "neon-033", "label": "wording", "why": "Restates the same mild chronic small vessel ischemic changes."}
+{"id": "neon-034", "label": "minor", "why": "Adds a trace pericardial effusion."}
+{"id": "neon-035", "label": "major", "why": "Replaces suspected appendicitis with mesenteric adenitis, avoiding operative planning."}
+{"id": "neon-036", "label": "wording", "why": "Reorders unchanged emphysema and lymph node findings."}
+{"id": "neon-037", "label": "minor", "why": "Removes mild hepatic steatosis."}
+{"id": "neon-038", "label": "major", "why": "Revised pulmonary nodule size crosses the threshold for more intensive evaluation."}
+{"id": "neon-039", "label": "minor", "why": "Adds uncomplicated colonic diverticulosis."}
+{"id": "neon-040", "label": "wording", "why": "Rephrases negative stone protocol findings."}
+{"id": "neon-041", "label": "none", "why": "Reports are identical."}
+{"id": "neon-042", "label": "major", "why": "Corrects pneumothorax laterality from left to right."}
+{"id": "neon-043", "label": "minor", "why": "Changes surveillance intervals for the same 6 mm pulmonary nodule."}
+{"id": "neon-044", "label": "wording", "why": "Rephrases the negative head CT impression."}
+{"id": "neon-045", "label": "minor", "why": "Reclassifies a small effusion as mild pleural thickening."}
+{"id": "neon-046", "label": "major", "why": "Retracts suspected acute hemorrhage after identifying beam-hardening artifact."}
+{"id": "neon-047", "label": "wording", "why": "Rephrases the negative embolism impression and adds attestation."}
+{"id": "neon-048", "label": "none", "why": "Reports are identical."}
+{"id": "neon-049", "label": "major", "why": "Replaces suspected ileus with high-grade mechanical small bowel obstruction."}
+{"id": "neon-050", "label": "major", "why": "Retracts an indeterminate adrenal nodule and cancels dedicated diagnostic imaging."}
+{"id": "neon-051", "label": "wording", "why": "Restates stable mild cardiac enlargement and adds praise."}
+{"id": "neon-052", "label": "major", "why": "Adds right lower lobe pneumonia."}
+{"id": "neon-053", "label": "minor", "why": "Adds routine ultrasound surveillance for an unchanged gallbladder polyp."}
+{"id": "neon-054", "label": "wording", "why": "Rephrases the negative cervical trauma impression."}
+{"id": "neon-055", "label": "none", "why": "Reports are identical."}
+{"id": "neon-056", "label": "minor", "why": "Corrects laterality of a chronic caudate lacunar infarct."}
+{"id": "neon-057", "label": "major", "why": "Adds acute type B aortic dissection and possible hemothorax."}
+{"id": "neon-058", "label": "wording", "why": "Expands abbreviations and adds attending attestation."}
+{"id": "neon-059", "label": "minor", "why": "Corrects laterality of a stable simple renal cyst."}
+{"id": "neon-060", "label": "wording", "why": "Restates the negative diffusion and enhancement findings."}
+{"id": "neon-061", "label": "major", "why": "Adds a suspicious ring-enhancing frontal mass with edema and midline shift."}
+{"id": "neon-062", "label": "minor", "why": "Adds uncomplicated gallstones and a small fat-containing umbilical hernia."}
+{"id": "neon-063", "label": "wording", "why": "Reorders lung findings and describes the same bibasilar atelectasis."}
+{"id": "neon-064", "label": "minor", "why": "Adds a benign pineal cyst and mild chronic ethmoid mucosal thickening."}
+{"id": "neon-065", "label": "wording", "why": "Expands abbreviations without changing findings."}
+{"id": "neon-066", "label": "minor", "why": "Adds chronic osteophytes and mild bilateral foraminal narrowing."}
+{"id": "neon-067", "label": "wording", "why": "Restates age-appropriate volume loss and adds attending attestation."}
+{"id": "neon-068", "label": "wording", "why": "Consolidates the same satisfactory tube and line positions."}
+{"id": "neon-069", "label": "wording", "why": "Adds praise and attending attestation only."}
+{"id": "neon-070", "label": "none", "why": "Reports are identical."}

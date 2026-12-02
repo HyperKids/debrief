@@ -1,0 +1,28 @@
+.done {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 12px;
+  padding: calc(var(--sat) + 40px) 24px calc(var(--sab) + 40px);
+}
+.done-tick { width: 56px; height: 56px; }
+.done-tick circle { fill: rgba(95, 208, 160, 0.14); }
+.done-tick path {
+  fill: none;
+  stroke: var(--agree);
+  stroke-width: 2.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  animation: draw 0.5s 0.2s var(--ease) forwards;
+}
+.done h1 { font-size: 28px; }
+.done p { max-width: 320px; font-size: 14.5px; }
+.done-counts { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 14px; font-size: 13.5px; color: var(--dim); margin: 8px 0 14px; }
+.done-counts b { color: var(--ink); }
+.done-counts span { display: inline-flex; align-items: center; gap: 6px; }

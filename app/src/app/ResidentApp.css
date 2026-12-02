@@ -1,0 +1,101 @@
+.ra {
+  position: relative;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  background: var(--bg);
+  overflow: hidden;
+}
+.ra-side {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+}
+.ra-chrome {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: calc(var(--sat) + 14px) 18px 10px;
+  font-size: 15px;
+  font-weight: 600;
+}
+.ra-chrome .muted { margin-left: auto; font-size: 12.5px; font-weight: 400; white-space: nowrap; }
+.ra-embedded .ra-chrome { padding-top: 12px; }
+
+.ra-desktop {
+  display: grid;
+  grid-template-columns: 360px 1fr;
+}
+.ra-desktop .ra-side {
+  border-right: 1px solid var(--line);
+}
+.ra-desktop .home-actions { display: none; }
+.ra-embedded .home-foot { display: none; }
+.ra-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  color: var(--dim);
+}
+
+.scrim {
+  position: absolute;
+  inset: 0;
+  z-index: 5;
+  background: rgba(0, 0, 0, 0.55);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s;
+}
+.scrim-on { opacity: 1; pointer-events: auto; }
+.sheet {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 6;
+  height: 86%;
+  display: flex;
+  flex-direction: column;
+  background: var(--panel);
+  border-radius: 22px 22px 0 0;
+  transform: translateY(104%);
+  visibility: hidden;
+  transition: transform 0.45s var(--ease), visibility 0s 0.45s;
+  box-shadow: 0 -1px 0 rgba(255, 255, 255, 0.1), 0 -20px 50px rgba(0, 0, 0, 0.5);
+}
+.sheet-open { transform: none; visibility: visible; transition-delay: 0s; }
+.sheet-top { flex: none; position: relative; display: flex; justify-content: flex-end; padding: 10px 12px 4px; }
+.sheet-grab { position: absolute; left: 50%; top: 0; width: 80px; height: 22px; margin-left: -40px; display: grid; place-items: center; }
+.sheet-grab i { width: 38px; height: 4.5px; border-radius: 3px; background: rgba(255, 255, 255, 0.28); }
+.sheet-x {
+  height: 34px;
+  padding: 0 16px;
+  border-radius: 17px;
+  background: rgba(255, 255, 255, 0.12);
+  font-size: 14px;
+  font-weight: 600;
+}
+.sheet-body {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  padding: 0 18px calc(var(--sab) + 24px);
+}
+.ra-desktop .ask {
+  left: 50%;
+  top: 50%;
+  bottom: auto;
+  width: 460px;
+  height: auto;
+  border-radius: 18px;
+  transform: translate(-50%, -50%);
+}
+
+.ra:not(.ra-embedded) {
+  padding-inline: env(safe-area-inset-left, 0px) env(safe-area-inset-right, 0px);
+}

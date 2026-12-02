@@ -1,0 +1,116 @@
+.integration {
+  width: min(100% - 40px, 1120px);
+  margin-inline: auto;
+  padding: max(22px, var(--sat)) 0 max(64px, var(--sab));
+}
+.integration nav,
+.integration-report > header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.integration-title { margin: 36px 0 26px; }
+.integration-title h1 { margin: 0; font-size: clamp(30px, 4vw, 48px); line-height: 1.08; letter-spacing: -.045em; }
+.integration-title p { margin: 12px 0 0; color: var(--dim); line-height: 1.5; }
+.integration-cases { display: grid; gap: 18px; }
+.integration-case {
+  min-width: 0;
+  background: #12171e;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+}
+.integration-case-body {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 38%);
+  align-items: start;
+  gap: clamp(16px, 3vw, 36px);
+  padding: clamp(16px, 2.5vw, 28px);
+}
+.integration-report:only-child { grid-column: 1 / -1; }
+.integration-case h2 { margin: 0; font-size: clamp(20px, 2vw, 26px); line-height: 1.15; letter-spacing: -.025em; }
+.integration-badge {
+  flex: none;
+  padding: 4px 9px;
+  border-radius: 20px;
+  border: 1px solid #3e4652;
+  background: #252d37;
+  color: #cbd3df;
+  font-size: 12px;
+  font-weight: 600;
+}
+.integration-badge.live { color: #9ce9c5; background: #163229; border-color: #2d5847; }
+.integration-edits {
+  margin: 20px 0 12px;
+  padding: clamp(14px, 2vw, 22px);
+  background: #0d1117;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  overflow-wrap: anywhere;
+}
+.integration-edits > p { margin: 0; }
+.integration-edits .report { font-size: 16px; line-height: 1.65; }
+.integration-edits .report h4 { margin-bottom: 8px; color: var(--dim); }
+.integration-meta,
+.integration-image figcaption { margin: 0; color: var(--dim); font-size: 12px; line-height: 1.5; }
+.integration-meta time { display: inline-block; }
+.integration-image { margin: 0; }
+.integration-frame {
+  position: relative;
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1;
+  overflow: hidden;
+  background: #080a0d;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  color: var(--dim);
+  font-size: 13px;
+}
+.integration-frame img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; background: #000; }
+.integration-frame img:has(+ span) { opacity: 0; }
+.integration-image figcaption { margin-top: 7px; }
+.integration-details { padding: 0 clamp(16px, 2.5vw, 28px); border-top: 1px solid var(--line); }
+.integration-details summary { width: fit-content; padding: 12px 0; color: var(--dim); cursor: pointer; font-size: 13px; }
+.integration-details summary:hover, .integration-details summary:focus-visible { color: var(--ink); }
+.integration-details dl { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 8px 16px; margin: 4px 0 18px; font-size: 13px; }
+.integration-details dt { color: var(--dim); }
+.integration-details dd { margin: 0; overflow-wrap: anywhere; }
+.integration-details a { color: #a6c7fc; }
+.integration-details h3 { margin: 0 0 8px; font-size: 13px; }
+.integration-details pre {
+  max-height: 300px;
+  margin: 0 0 18px;
+  padding: 14px;
+  overflow: auto;
+  background: #0b0e13;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  font-size: 12px;
+}
+.integration-flow { margin-top: 40px; }
+.integration-flow h2 { margin: 0 0 14px; font-size: 22px; letter-spacing: -.025em; }
+.integration-flow ol {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  background: #12171e;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+.integration-flow li { display: grid; align-content: start; gap: 5px; padding: 16px 20px; }
+.integration-flow li + li { border-left: 1px solid var(--line); }
+.integration-flow span { color: var(--dim); font-size: 14px; line-height: 1.5; }
+@media (max-width: 680px) {
+  .integration { width: calc(100% - 28px); }
+  .integration-title { margin: 26px 0 20px; }
+  .integration-case-body, .integration-flow ol { grid-template-columns: 1fr; }
+  .integration-edits { margin-top: 14px; }
+  .integration-edits .report { font-size: 15px; line-height: 1.55; }
+  .integration-image { width: min(100%, 420px); }
+  .integration-flow li + li { border-left: 0; border-top: 1px solid var(--line); }
+  .integration-details dl { grid-template-columns: 1fr; gap: 4px; }
+  .integration-details dd + dt { margin-top: 8px; }
+}

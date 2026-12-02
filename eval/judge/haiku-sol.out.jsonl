@@ -1,0 +1,54 @@
+{"id": "sol-001", "correct": true, "unsupported": true, "tone_ok": true, "note": "The final records the call without identifying the caller."}
+{"id": "sol-003", "correct": true, "unsupported": false, "tone_ok": true, "note": ""}
+{"id": "sol-005", "correct": true, "unsupported": false, "tone_ok": true, "note": ""}
+{"id": "sol-007", "correct": true, "unsupported": true, "tone_ok": true, "note": "The final documents multiplanar review, but the timing and reviewer are unspecified."}
+{"id": "sol-009", "correct": true, "unsupported": true, "tone_ok": true, "note": "The report provides no follow-up recommendation."}
+{"id": "sol-012", "correct": true, "unsupported": false, "tone_ok": true, "note": ""}
+{"id": "sol-013", "correct": true, "unsupported": false, "tone_ok": true, "note": ""}
+{"id": "sol-015", "correct": true, "unsupported": true, "tone_ok": true, "note": "The final does not establish whether urgent surgical contact is needed."}
+{"id": "sol-016", "correct": true, "unsupported": false, "tone_ok": true, "note": ""}
+{"id": "sol-017", "correct": true, "unsupported": true, "tone_ok": true, "note": "Actual impact on acute care is undocumented."}
+{"id": "sol-018", "correct": true, "unsupported": false, "tone_ok": true, "note": ""}
+{"id": "sol-019", "correct": true, "unsupported": false, "tone_ok": true, "note": ""}
+{"id": "sol-021", "correct": true, "unsupported": false, "tone_ok": true, "note": ""}
+{"id": "sol-022", "correct": true, "unsupported": false, "tone_ok": true, "note": ""}
+{"id": "sol-023", "correct": true, "unsupported": true, "tone_ok": true, "note": "The rib fracture was added, and acute-care impact is undocumented."}
+{"id": "sol-025", "correct": true, "unsupported": true, "tone_ok": true, "note": "The final does not document a management change."}
+{"id": "sol-026", "correct": true, "unsupported": false, "tone_ok": true, "note": ""}
+{"id": "sol-028", "correct": true, "unsupported": false, "tone_ok": true, "note": ""}
+{"id": "sol-029", "correct": true, "unsupported": true, "tone_ok": false, "note": "Immobilization changes are undocumented, and the instruction to act sounds admonishing."}
+{"id": "sol-030", "correct": true, "unsupported": false, "tone_ok": true, "note": ""}
+{"id": "sol-032", "correct": true, "unsupported": false, "tone_ok": false, "note": "The final sentence sounds admonishing."}
+{"id": "sol-034", "correct": true, "unsupported": true, "tone_ok": true, "note": "Actual impact on acute care is undocumented."}
+{"id": "sol-035", "correct": true, "unsupported": true, "tone_ok": true, "note": "Actual impact on acute care is undocumented."}
+{"id": "sol-036", "correct": true, "unsupported": false, "tone_ok": true, "note": ""}
+{"id": "sol-038", "correct": true, "unsupported": true, "tone_ok": true, "note": "Color Doppler flow is documented, but a repeat check is not."}
+{"id": "sol-039", "correct": true, "unsupported": true, "tone_ok": true, "note": "The final records the call without identifying the caller."}
+{"id": "sol-040", "correct": true, "unsupported": false, "tone_ok": true, "note": ""}
+{"id": "sol-041", "correct": true, "unsupported": true, "tone_ok": true, "note": "Both views were acquired, but visibility on each is undocumented."}
+{"id": "sol-044", "correct": true, "unsupported": true, "tone_ok": true, "note": "A neurosurgical handoff is not described."}
+{"id": "sol-045", "correct": true, "unsupported": false, "tone_ok": true, "note": ""}
+{"id": "sol-046", "correct": true, "unsupported": true, "tone_ok": true, "note": "The final does not direct the resident to notify the team."}
+{"id": "sol-047", "correct": true, "unsupported": true, "tone_ok": true, "note": "Actual impact on acute care is undocumented."}
+{"id": "sol-049", "correct": true, "unsupported": false, "tone_ok": true, "note": ""}
+{"id": "sol-050", "correct": true, "unsupported": true, "tone_ok": true, "note": "Actual impact on acute care is undocumented."}
+{"id": "sol-051", "correct": true, "unsupported": false, "tone_ok": true, "note": ""}
+{"id": "sol-052", "correct": true, "unsupported": true, "tone_ok": true, "note": "The reports do not identify a prelim template error."}
+{"id": "sol-054", "correct": true, "unsupported": true, "tone_ok": false, "note": "Management change is undocumented, and the closing instruction sounds admonishing."}
+{"id": "sol-055", "correct": true, "unsupported": false, "tone_ok": true, "note": ""}
+{"id": "sol-058", "correct": true, "unsupported": true, "tone_ok": true, "note": "The final records the discussion without identifying the caller."}
+{"id": "sol-061", "correct": true, "unsupported": true, "tone_ok": true, "note": "The final records the discussion without identifying the caller."}
+{"id": "sol-062", "correct": true, "unsupported": false, "tone_ok": true, "note": ""}
+{"id": "sol-063", "correct": true, "unsupported": false, "tone_ok": true, "note": ""}
+{"id": "sol-065", "correct": true, "unsupported": false, "tone_ok": true, "note": ""}
+{"id": "sol-068", "correct": true, "unsupported": true, "tone_ok": true, "note": "The final describes diffusion brightness from artifact, without true restriction."}
+{"id": "sol-070", "correct": true, "unsupported": false, "tone_ok": true, "note": ""}
+{"id": "sol-073", "correct": true, "unsupported": true, "tone_ok": true, "note": "The reports do not establish intermediate-risk PE."}
+{"id": "sol-076", "correct": true, "unsupported": true, "tone_ok": true, "note": "The report does not attribute the sequence review to the resident."}
+{"id": "sol-077", "correct": true, "unsupported": true, "tone_ok": true, "note": "Immobilization and neurosurgical management changes are undocumented."}
+{"id": "sol-078", "correct": true, "unsupported": true, "tone_ok": true, "note": "Actual impact on acute management is undocumented."}
+{"id": "sol-081", "correct": true, "unsupported": true, "tone_ok": true, "note": "Actual impact on care is undocumented."}
+{"id": "sol-083", "correct": true, "unsupported": true, "tone_ok": true, "note": "Superimposition is not a chronic finding, and care impact is undocumented."}
+{"id": "sol-084", "correct": true, "unsupported": false, "tone_ok": true, "note": ""}
+{"id": "sol-088", "correct": true, "unsupported": false, "tone_ok": true, "note": ""}
+{"id": "sol-089", "correct": true, "unsupported": false, "tone_ok": true, "note": ""}

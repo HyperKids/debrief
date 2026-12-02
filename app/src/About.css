@@ -1,0 +1,12 @@
+.about {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: calc(var(--sat) + 36px) 20px calc(var(--sab) + 36px);
+  display: grid;
+  gap: 14px;
+}
+.about header { display: flex; align-items: center; gap: 10px; font-size: 17px; }
+.about header .muted { font-size: 12.5px; }
+.about h3 { margin-top: 10px; font-size: 14px; }
+.about ul { padding-left: 18px; color: var(--dim); font-size: 13.5px; display: grid; gap: 8px; }
+.about nav { display: flex; gap: 8px; margin-top: 16px; }
