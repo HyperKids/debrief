@@ -99,7 +99,7 @@ Solo entry built with Claude Code (Opus 5.5) coordinating GitHub Copilot CLI and
 
 ### Stats for nerds
 
-- Human hours: ~15 hours over 1.5 days
+- Human hours: ~22 hours over 1.5 days
 - Human input: ~17,500 words
 - Share of code written by AI: 100%
 - Built entirely during the hackathon: first commit Mon Nov 30 5:51 PM PT, after the 9 AM kickoff. 95 commits through Wed Dec 2 6:30 AM PT, squashed to one for this public repo
